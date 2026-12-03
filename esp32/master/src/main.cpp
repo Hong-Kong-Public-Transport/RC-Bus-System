@@ -3,7 +3,6 @@
 #include <init_print.h>
 #include <spi_master.h>
 #include <display_transaction_master.h>
-#include "settings.h"
 
 #define TOTAL_DISPLAY_GROUPS 1
 
